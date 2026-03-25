@@ -10,6 +10,10 @@ fun main() {
 
     println(number)
     println(temperature)
+    println(mydecimal)
+    println(score)
+    println(greeting)
+    println(haswings)
 
 
 }
